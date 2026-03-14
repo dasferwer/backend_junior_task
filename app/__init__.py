@@ -1,0 +1,1 @@
+"""Backend junior task package."""
